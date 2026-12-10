@@ -13,6 +13,4 @@ Visit `http://localhost:3000/products` in your browser.
 
 ## Deploy to Netlify
 
-1. Push this folder to a GitHub repository.
-2. Log in to [Netlify](https://www.netlify.com/) and choose **Import from Git**.
-3. Select your repository and click **Deploy** (Build command: `npm run build`, Publish directory: `dist` or Netlify auto-detected Nuxt preset).
+vous pouvez consulter le site sur: https://fake-store-nuxt-tp.netlify.app
